@@ -1,0 +1,27 @@
+Title: tex-block-forms
+------------------------------------
+
+The colon block, then a sentence on the next line:
+
+:::TeX
+\textbf{LaTeX-only block.}
+:::
+The sentence after the colon block.
+
+The colon block, then a blank line and a paragraph:
+
+:::TeX
+\textbf{Another LaTeX-only block.}
+:::
+
+The paragraph after it.
+
+@TeX+[\noindent]
+A paragraph after the block form, set without its indent.
+
+@begin(TeX)
+\noindent
+@end(TeX)
+After @begin(TeX), which is unchanged.
+
+Inline @TeX[\(\gamma\)] stays inside its sentence.
