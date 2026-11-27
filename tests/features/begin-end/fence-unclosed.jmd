@@ -1,0 +1,5 @@
+Before the block.
+
+@begin(panel)
+```
+@end(panel)

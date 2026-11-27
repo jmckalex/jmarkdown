@@ -1,0 +1,17 @@
+@begin(panel)
+Outer.
+
+    @begin(note)
+    Inner prose.
+
+    ```
+    @end(note)
+    ```
+
+    After the code.
+    @end(note)
+
+Outer again.
+@end(panel)
+
+outside

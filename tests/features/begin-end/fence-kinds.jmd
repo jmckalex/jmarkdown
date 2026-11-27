@@ -1,0 +1,23 @@
+@begin(panel)
+A tilde fence:
+
+~~~
+@end(panel)
+~~~
+
+after the tilde fence
+@end(panel)
+
+@begin(panel)
+A longer fence holding a shorter one:
+
+````markdown
+```
+@end(panel)
+```
+````
+
+after the long fence
+@end(panel)
+
+outside

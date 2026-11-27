@@ -1,0 +1,11 @@
+@begin(panel)
+before
+
+```
+@end(panel)
+```
+
+after
+@end(panel)
+
+outside
