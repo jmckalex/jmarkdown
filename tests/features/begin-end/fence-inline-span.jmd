@@ -1,0 +1,15 @@
+@begin(panel)
+```query``` filters notes by their properties.
+@end(panel)
+
+@begin(panel)
+```tasks``` gathers the open tasks; the fence below shows a closer:
+
+```
+@end(panel)
+```
+
+after the fence
+@end(panel)
+
+outside

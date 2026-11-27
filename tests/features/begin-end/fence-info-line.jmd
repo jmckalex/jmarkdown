@@ -1,0 +1,12 @@
+@begin(panel)
+A fence that shows the start of another:
+
+```
+```js
+@end(panel)
+```
+
+after the fence
+@end(panel)
+
+outside

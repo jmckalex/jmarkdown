@@ -1,0 +1,36 @@
+@begin(panel)
+A closer may end in spaces:
+
+```
+@end(panel)
+```   
+
+A longer closer:
+
+```
+@end(panel)
+````
+
+A tab after the run is not a closer:
+
+```
+```	
+@end(panel)
+```
+
+A tilde fence's info string may hold a backtick:
+
+~~~ text `x`
+@end(panel)
+~~~
+
+A closer may end in tildes, as marked reads it (this case comes last: a fence after it would hide a wrong reading):
+
+```
+@end(panel)
+```~
+
+after the fences
+@end(panel)
+
+outside
