@@ -1,0 +1,23 @@
+@begin(panel)
+A backtick fence holding a tilde line:
+
+```
+~~~
+@end(panel)
+```
+
+after the backtick fence
+@end(panel)
+
+@begin(panel)
+A tilde fence holding a backtick line:
+
+~~~
+```
+@end(panel)
+~~~
+
+after the tilde fence
+@end(panel)
+
+outside
