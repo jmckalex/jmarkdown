@@ -1,0 +1,21 @@
+<p>Joined quotes is off by default, and a quote is CommonMark's: a line with no quote marker straight after its text is a lazy continuation and stays inside the quote.</p>
+<blockquote>
+  <p>The first line of a quote,
+    a lazy line, inside it.</p>
+</blockquote>
+<blockquote>
+  <blockquote>
+    <p>An inner quote's line,
+      its outer quote's line, read as the inner quote's.</p>
+  </blockquote>
+</blockquote>
+<blockquote>
+  <p>A quote, and an environment opener straight after it:</p>
+  <div class="panel">
+    <p>the whole block is pulled into the quote.</p>
+  </div>
+</blockquote>
+<p>A paragraph straight before a quote</p>
+<blockquote>
+  <p>is followed by a quote, with no classes.</p>
+</blockquote>

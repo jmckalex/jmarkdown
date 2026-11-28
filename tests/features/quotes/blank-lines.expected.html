@@ -1,0 +1,27 @@
+<p>A paragraph, then a blank line.</p>
+<blockquote>
+  <p>A quote with a blank line on both sides joins nothing.</p>
+</blockquote>
+<p>A paragraph after the blank line.</p>
+<blockquote class="jmd-joined-before">
+  <p>A quote straight after it, then a blank line: joined before only.</p>
+</blockquote>
+<p>Not a continuation.</p>
+<div class="callout markdown-alert markdown-alert-note" data-callout="note">
+  <p class="callout-title markdown-alert-title"><svg class="callout-icon" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M410.3 231l11.3-11.3-33.9-33.9-62.1-62.1L291.7 89.8l-11.3 11.3-22.6 22.6L58.6 322.9c-10.4 10.4-18 23.3-22.2 37.4L1 480.7c-2.5 8.4-.2 17.5 6.1 23.7s15.3 8.5 23.7 6.1l120.3-35.4c14.1-4.2 27-11.8 37.4-22.2L387.7 253.7 410.3 231zM160 399.4l-9.1 22.7c-4 3.1-8.5 5.4-13.3 6.9L59.4 452l23-78.1c1.4-4.9 3.8-9.4 6.9-13.3l22.7-9.1 0 32c0 8.8 7.2 16 16 16l32 0zM362.7 18.7L348.3 33.2 325.7 55.8 314.3 67.1l33.9 33.9 62.1 62.1 33.9 33.9 11.3-11.3 22.6-22.6 14.5-14.5c25-25 25-65.5 0-90.5L453.3 18.7c-25-25-65.5-25-90.5 0zm-47.4 168l-144 144c-6.2 6.2-16.4 6.2-22.6 0s-6.2-16.4 0-22.6l144-144c6.2-6.2 16.4-6.2 22.6 0s6.2 16.4 0 22.6z"></path>
+    </svg><span class="callout-title-inner">Note</span></p>
+  <div class="callout-content">
+    <p>A callout, then a blank line: not joined.</p>
+  </div>
+</div>
+<p>Not a continuation: the callout takes the blank line's newline into its own text, and that is read as a blank line.</p>
+<details class="callout markdown-alert markdown-alert-tip is-collapsible" data-callout="tip">
+  <summary class="callout-title markdown-alert-title"><svg class="callout-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M159.3 5.4c7.8-7.3 19.9-7.2 27.7 .1c27.6 25.9 53.5 53.8 77.7 84c11-14.4 23.5-30.1 37-42.9c7.9-7.4 20.1-7.4 28 .1c34.6 33 63.9 76.6 84.5 118c20.3 40.8 33.8 82.5 33.8 111.9C448 404.2 348.2 512 224 512C98.4 512 0 404.1 0 276.5c0-38.4 17.8-85.3 45.4-131.7C73.3 97.7 112.7 48.6 159.3 5.4zM225.7 416c25.3 0 47.7-7 68.8-21c42.1-29.4 53.4-88.2 28.1-134.4c-4.5-9-16-9.6-22.5-2l-25.2 29.3c-6.6 7.6-18.5 7.4-24.7-.5c-16.5-21-46-58.5-62.8-79.8c-6.3-8-18.3-8.1-24.7-.1c-33.8 42.5-50.8 69.3-50.8 99.4C112 375.4 162.6 416 225.7 416z"></path>
+    </svg><span class="callout-title-inner">Folded</span></summary>
+  <div class="callout-content">
+    <p>A folded callout, then a line of spaces: not joined.</p>
+  </div>
+</details>
+<p>Not a continuation either.</p>

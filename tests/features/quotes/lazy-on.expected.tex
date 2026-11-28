@@ -1,0 +1,12 @@
+With Joined quotes on, a quote ends at its first line with no quote marker. That line starts a paragraph, and with no blank line before it the paragraph continues the one the quote interrupted.
+
+\begin{quote}
+The first line of a quote,
+\end{quote}
+a line with no marker: it leaves the quote, as a continued paragraph.
+
+\begin{quote}
+A quote, then a line with a marker after four spaces:
+\end{quote}
+    > a quote marker takes at most three spaces, so this line leaves the quote too.
+

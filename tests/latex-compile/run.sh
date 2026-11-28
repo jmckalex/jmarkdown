@@ -150,6 +150,9 @@ for tex in $(find "$REPO/tests/features" "$REPO/tests/callouts" -name '*.expecte
 		# against <name>.pdf-text, since a `%` TeX took as its comment still
 		# compiled where it lost the rest of its line.
 		percent)           extra='\usepackage{amsthm}\usepackage{thmtools}\declaretheorem{theorem}\usepackage{tcolorbox}\tcbuselibrary{skins,breakable}\usepackage{graphicx}\usepackage{tikz}\usetikzlibrary{svg.path}\usepackage{booktabs}\usepackage{hyperref}'; needs='thmtools.sty tcolorbox.sty tikz.sty booktabs.sty hyperref.sty' ;;
+		# quotes: Joined quotes' callouts are tcolorboxes (callout-latex.js),
+		# and its environment-line fixtures open a generic panel.
+		quotes)            extra='\usepackage{tcolorbox}\tcbuselibrary{skins,breakable}\usepackage{graphicx}\usepackage{tikz}\usetikzlibrary{svg.path}\newenvironment{panel}{}{}'; needs='tcolorbox.sty tikz.sty' ;;
 		# footnotes: in-code's fenced block and markdown-demo are minted.
 		footnotes)         extra='\usepackage{minted}'; needs='minted.sty' ;;
 		*)                 extra='';                                      needs='' ;;
@@ -206,7 +209,7 @@ for tex in $(find "$REPO/tests/features" "$REPO/tests/callouts" -name '*.expecte
 		} >"$work/doc.tex"
 	fi
 
-	if { [ "$category" = "callouts" ] || [ "$category" = "alerts" ] || [ "$category" = "tabbing" ] || [ "$category" = "code-highlightjs" ] || [ "$category" = "entities" ] || [ "$category" = "images" ] || [ "$category" = "percent" ] || [ "$label" = "code/end-minted" ]; } && command -v lualatex >/dev/null 2>&1; then
+	if { [ "$category" = "callouts" ] || [ "$category" = "alerts" ] || [ "$category" = "quotes" ] || [ "$category" = "tabbing" ] || [ "$category" = "code-highlightjs" ] || [ "$category" = "entities" ] || [ "$category" = "images" ] || [ "$category" = "percent" ] || [ "$label" = "code/end-minted" ]; } && command -v lualatex >/dev/null 2>&1; then
 		engines='pdflatex lualatex'
 	fi
 	for engine in $engines; do

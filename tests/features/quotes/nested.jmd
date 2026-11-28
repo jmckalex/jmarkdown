@@ -1,0 +1,11 @@
+---
+Title: nested quotes with Joined quotes on
+Joined quotes: true
+---
+
+> > An inner quote's line,
+> its outer quote's line: it leaves the inner quote and continues inside the outer one.
+
+> > Inner,
+> outer,
+outside both: it leaves both quotes and continues after the outer one.

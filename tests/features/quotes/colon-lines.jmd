@@ -1,0 +1,11 @@
+---
+Title: a colon container after a quote
+Joined quotes: true
+---
+
+> A quote, and a colon container straight after it:
+:::note
+the container is its own block, after the quote.
+:::
+
+After the container.

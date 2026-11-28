@@ -1,0 +1,11 @@
+---
+Title: an environment opener after a quote
+Joined quotes: true
+---
+
+> A quote, and an environment opener straight after it:
+@begin(panel)
+the environment is its own block, after the quote.
+@end(panel)
+
+After the panel.

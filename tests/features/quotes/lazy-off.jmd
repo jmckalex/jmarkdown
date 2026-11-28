@@ -1,0 +1,19 @@
+---
+Title: quotes with Joined quotes off
+---
+
+Joined quotes is off by default, and a quote is CommonMark's: a line with no quote marker straight after its text is a lazy continuation and stays inside the quote.
+
+> The first line of a quote,
+a lazy line, inside it.
+
+> > An inner quote's line,
+> its outer quote's line, read as the inner quote's.
+
+> A quote, and an environment opener straight after it:
+@begin(panel)
+the whole block is pulled into the quote.
+@end(panel)
+
+A paragraph straight before a quote
+> is followed by a quote, with no classes.

@@ -1,0 +1,23 @@
+---
+Title: blank lines keep quotes apart
+Joined quotes: true
+---
+
+A paragraph, then a blank line.
+
+> A quote with a blank line on both sides joins nothing.
+
+A paragraph after the blank line.
+> A quote straight after it, then a blank line: joined before only.
+
+Not a continuation.
+
+> [!note]
+> A callout, then a blank line: not joined.
+
+Not a continuation: the callout takes the blank line's newline into its own text, and that is read as a blank line.
+
+> [!tip]- Folded
+> A folded callout, then a line of spaces: not joined.
+   
+Not a continuation either.

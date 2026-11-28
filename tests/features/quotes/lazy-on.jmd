@@ -1,0 +1,12 @@
+---
+Title: a lazy line with Joined quotes on
+Joined quotes: true
+---
+
+With Joined quotes on, a quote ends at its first line with no quote marker. That line starts a paragraph, and with no blank line before it the paragraph continues the one the quote interrupted.
+
+> The first line of a quote,
+a line with no marker: it leaves the quote, as a continued paragraph.
+
+> A quote, then a line with a marker after four spaces:
+    > a quote marker takes at most three spaces, so this line leaves the quote too.
