@@ -163,7 +163,8 @@ echo
 
 # 19. quote-joins — `Joined quotes` (src/quote-joins.js) in full HTML, whose
 #     flagged blocks keep their data-source-line, and from each route that sets
-#     it (project config, header, host); unset, quotes as they always were.
+#     it (project config, header, host); unset, on (the default since
+#     2026-12-01); false, by any route, quotes as CommonMark reads them.
 #     The rendering itself is tests/features/quotes. Gates CI.
 echo "------ quote-joins ------"
 sh "$REPO/tests/quote-joins/run.sh"

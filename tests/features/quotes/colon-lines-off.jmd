@@ -1,5 +1,6 @@
 ---
 Title: a colon container after a quote, Joined quotes off
+Joined quotes: false
 ---
 
 > A quote, and a colon container straight after it:
