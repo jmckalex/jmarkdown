@@ -479,11 +479,12 @@ By <span class="hljs-keyword">\ref</span>{eq:mass} and <span class="hljs-keyword
   <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"theorem-label"</span>&gt;</span>Theorem 1 (Pythagoras).<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span> … <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
 </code></pre>
-<p>A proof carries the <code>proof-env</code> class and a trailing QED span; an equation
-  carries the <code>equation</code> class with its math body and a parenthesised number:</p>
+<p>A proof carries the <code>proof-env</code> class and ends with a QED span, inside its
+  last paragraph (or after its last block, when that is not a paragraph — a
+  list, say); an equation carries the <code>equation</code> class with its math body and a
+  parenthesised number:</p>
 <pre><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"proof-env"</span>&gt;</span>
-  <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"proof-label"</span>&gt;</span>Proof.<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span> … <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
-  <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"qed"</span>&gt;</span>∎<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"proof-label"</span>&gt;</span>Proof.<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span> … <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"qed"</span>&gt;</span>∎<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
 
 <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"equation"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"eq:mass"</span>&gt;</span>

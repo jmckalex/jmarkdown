@@ -323,13 +323,14 @@ label span:
 </div>
 ```
 
-A proof carries the `proof-env` class and a trailing QED span; an equation
-carries the `equation` class with its math body and a parenthesised number:
+A proof carries the `proof-env` class and ends with a QED span, inside its
+last paragraph (or after its last block, when that is not a paragraph — a
+list, say); an equation carries the `equation` class with its math body and a
+parenthesised number:
 
 ```html
 <div class="proof-env">
-  <p><span class="proof-label">Proof.</span> … </p>
-  <span class="qed">∎</span>
+  <p><span class="proof-label">Proof.</span> … <span class="qed">∎</span></p>
 </div>
 
 <div class="equation" id="eq:mass">
