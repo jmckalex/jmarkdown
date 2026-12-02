@@ -108,5 +108,9 @@ const ok = JSON.stringify(fromCss) === JSON.stringify(fromJs) && Object.keys(fro
 if (!ok) { console.error(JSON.stringify({ fromCss, fromJs, base })); process.exit(1); }
 " 2>"$SCRATCH/palette.err"; then pass "palette/css-matches-latex"; else fail "palette/css-matches-latex" "$(cat "$SCRATCH/palette.err")"; fi
 
+# --- the stylesheet keeps the proof ∎ rules Clew shares (qed-rules.mjs) ----------
+
+if node "$HERE/qed-rules.mjs" "$REPO/src/jmarkdown.css" 2>"$SCRATCH/qed.err"; then pass "stylesheet/proof-qed-rules"; else fail "stylesheet/proof-qed-rules" "$(cat "$SCRATCH/qed.err")"; fi
+
 echo "callouts: $passed passed, $failed failed"
 [ "$failed" -eq 0 ]

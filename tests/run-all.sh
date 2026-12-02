@@ -58,7 +58,9 @@ echo
 
 # 7. callouts — custom callout types from a project config (`Callouts`) and the
 #    applyCustomCallouts() host hook, hostile definitions included. A suite
-#    because the definitions need a .jmarkdown/config.json. Gates CI.
+#    because the definitions need a .jmarkdown/config.json. Also: the
+#    stylesheet still holds the proof ∎ rules Clew shares (qed-rules.mjs).
+#    Gates CI.
 echo "------ callouts ------"
 sh "$REPO/tests/callouts/run.sh"
 callouts_status=$?
